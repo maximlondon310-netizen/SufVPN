@@ -1,1 +1,21 @@
+#announce: 🔰 Нажми на спидометр или молнию, чтобы проверить соединение. Меньше ms - лучше | n/a - не работает. Если ВПН плохо работает, то нажмите на 🔄️ либо напишите в тех.поддержку нажав на значок телеграм.
+#profile-web-page-url: https://t.me/Sans_ink
+#profile-title: 🌟Shiield🌟
+#support-url: https://t.me/Sans_ink
+#profile-update-interval: 1
 
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:1?encryption=none&security=none&type=tcp#%D0%9E%D0%B1%D1%8B%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BE%D0%B1%D1%85%D0%BE%D0%B4%20WiFi%E2%AC%87%EF%B8%8F
+
+///тут обычные сервера 
+
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@de1.soshelper.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=de1.soshelper.space&fp=firefox&pbk=lu3b7ObayFYyRKI3JmS4ZDOyOvAqoOXfat4tGMthEWU&sid=4053a5e7f356b8d5&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@us1.soshelper.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us1.soshelper.space&fp=firefox&pbk=OYL3nDfmnv50yOTc-7bWqlB8DS483D7GdYh6DNYn0j0&sid=67ff389d27392709&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@ai1.soshelper.space:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ai1.soshelper.space&fp=firefox&pbk=ugb5nvCnO_wqy7F78cT8Z3N6m6_1tbE4ORa86u-dk1E&sid=e0b9aafcba6355f7&type=tcp&headerType=none#%F0%9F%A4%96%20%D0%9D%D0%B5%D0%B9%D1%80%D0%BE%D1%81%D0%B5%D1%82%D0%B8
+
+vless://0455196b-2fa2-4d65-995d-44370c124d4a@senkg.animereze.site:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=senkg.animereze.site&fp=firefox&pbk=L1R-4vtZhYOrrap1zlIekMoBmrcKscBEs7ikTFd7f2U&sid=6b8bb095363349af&type=tcp#белые%20списки⬇️
+
+///тут белые списки
+
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@188.225.83.56:8004?encryption=none&security=tls&type=xhttp&host=origin.soshelper.space&path=%2F&mode=packet-up&sni=origin.soshelper.space&fp=firefox&alpn=h2%2Chttp%2F1.1#🇷🇺-Обход-LTE-XHTTP
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@metrics.lk.nehtar.online:443?encryption=none&security=tls&type=ws&host=metrics.lk.nehtar.online&path=%2Fgateway%2Fv1%2Fws%2F317e9a96d34cec4aacfe1f53ceebb02b&sni=metrics.lk.nehtar.online&fp=chrome&alpn=http%2F1.1#🇷🇺-Обход-LTE-WS
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@locationfree.icu:443?encryption=none&security=tls&type=xhttp&host=locationfree.icu&path=%2Fclient%2Freport%2F44850dc47cba%2F&mode=auto&sni=help.cs-on.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#🇷🇺-Обход-LTE-XHTTP-2
