@@ -18,7 +18,4 @@ vless://0455196b-2fa2-4d65-995d-44370c124d4a@senkg.animereze.site:443?encryption
 
 ///тут белые списки
 
-vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@188.225.83.56:8004?encryption=none&security=tls&type=xhttp&host=origin.soshelper.space&path=%2F&mode=packet-up&sni=origin.soshelper.space&fp=firefox&alpn=h2%2Chttp%2F1.1#🇷🇺-Обход-LTE-XHTTP
-vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@metrics.lk.nehtar.online:443?encryption=none&security=tls&type=ws&host=metrics.lk.nehtar.online&path=%2Fgateway%2Fv1%2Fws%2F317e9a96d34cec4aacfe1f53ceebb02b&sni=metrics.lk.nehtar.online&fp=chrome&alpn=http%2F1.1#🇷🇺-Обход-LTE-WS
-vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@locationfree.icu:443?encryption=none&security=tls&type=xhttp&host=locationfree.icu&path=%2Fclient%2Freport%2F44850dc47cba%2F&mode=auto&sni=help.cs-on.ru&fp=firefox&alpn=h2%2Chttp%2F1.1#🇷🇺-Обход-LTE-XHTTP-2
-vless://311b1981-c22c-4dec-ae47-6ec5c2cafa5a@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd#SufLTE❤️
+vless://d5c16f06-3157-4778-8797-cfd9a64f6c1b@get.stream.video.console.sowt.app:443?type=ws&security=tls&sni=get.stream.video.console.sowt.app&fp=edge&alpn=http%2F1.1&host=get.stream.video.console.sowt.app&path=%2Fgateway%2Fv1%2Fws%2F317e9a96d34cec4aacfe1f53ceebb02b&header=X-Whitelist-Header%3A%20b9f19fe0-9631-11f1-9ba2-6b0f2db05f84#%F0%9F%87%B7%F0%9F%87%BA%20%E2%9A%A1%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20LTE
